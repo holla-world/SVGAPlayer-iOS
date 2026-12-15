@@ -67,9 +67,7 @@ static SVGAParser *parser;
                                                 NSParagraphStyleAttributeName: para,
                                             }];
                  [self.aPlayer setAttributedText:str forKey:@"banner"];
-
                  [self.aPlayer startAnimation];
-                 
 //                 [self.aPlayer startAnimationWithRange:NSMakeRange(10, 25) reverse:YES];
              }
          } failureBlock:nil];
@@ -117,7 +115,6 @@ static SVGAParser *parser;
     
 }
 
-
 #pragma - mark SVGAPlayer Delegate
 - (void)svgaPlayerDidAnimatedToPercentage:(CGFloat)percentage {
     self.aSlider.value = percentage;
@@ -126,4 +123,5 @@ static SVGAParser *parser;
 - (void)svgaPlayerDidFinishedAnimation:(SVGAPlayer *)player {
     self.onBeginButton.selected = YES;
 }
+
 @end
